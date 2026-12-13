@@ -33,10 +33,55 @@ header{background:var(--ivory);border-bottom:1px solid #c5a45d80}.top{height:88p
 
 @media(max-width:850px){.intro-grid{grid-template-columns:1fr}.intro-art{width:min(560px,94%);margin:0 auto}.audience{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.audience{grid-template-columns:1fr}.aud{min-height:unset}.hero-statement{margin-left:auto;margin-right:auto}}
-</style></head><body>
+
+.holiday-offer{display:block;text-align:left;margin:24px 0 18px;padding:17px 18px;border:1px solid var(--gold);background:linear-gradient(120deg,#fffaf0,#f4e4c8);box-shadow:0 6px 18px #6b3b1718}
+.holiday-trim{font-size:1.35rem;letter-spacing:.28em;color:var(--gold2);text-align:center;margin:0 auto 10px}
+.holiday-offer .offer-label{font-size:.76rem;letter-spacing:.13em;color:var(--ruby);text-align:center}
+.holiday-prices{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:8px}
+.holiday-prices .old{font-size:1.8rem}
+.holiday-prices .new{font-size:3.4rem;color:var(--ruby)}
+.pricebox .holiday-trim{font-size:1.8rem;margin-bottom:12px}
+.pricebox .eyebrow{color:var(--gold2)}
+.price-old{font:1.8rem var(--serif);color:#c0b6a7;text-decoration:line-through;text-decoration-color:var(--ruby);text-decoration-thickness:2px;margin:12px 0 0}
+.price-new{font:500 clamp(3.8rem,8vw,5.2rem)/1 var(--serif);color:var(--gold2);margin:2px 0 22px}
+@media(max-width:560px){.holiday-offer{padding:14px 10px}.holiday-prices{gap:10px}.holiday-prices .old{font-size:1.5rem}.holiday-prices .new{font-size:2.8rem}}
+
+
+/* New Year decoration for the final price block */
+.holiday-pricebox{overflow:hidden;isolation:isolate;border:2px solid #c9a45f;background:
+radial-gradient(circle at 8% 12%,#ffffff18 0 2px,transparent 3px),
+radial-gradient(circle at 92% 18%,#ffffff18 0 2px,transparent 3px),
+linear-gradient(145deg,#102b29 0%,#101d2f 48%,#3b1018 100%)}
+.holiday-pricebox:before,.holiday-pricebox:after{content:"";position:absolute;z-index:-1;top:0;width:190px;height:220px;opacity:.95;pointer-events:none}
+.holiday-pricebox:before{left:0;background:radial-gradient(ellipse at 18% 15%,#1c6247 0 9%,transparent 10%),radial-gradient(ellipse at 32% 26%,#1c6247 0 9%,transparent 10%),radial-gradient(ellipse at 15% 39%,#1c6247 0 10%,transparent 11%),radial-gradient(circle at 45% 28%,#bd1725 0 7px,transparent 8px),radial-gradient(circle at 25% 52%,#d6b56c 0 6px,transparent 7px)}
+.holiday-pricebox:after{right:0;background:radial-gradient(ellipse at 82% 15%,#1c6247 0 9%,transparent 10%),radial-gradient(ellipse at 68% 26%,#1c6247 0 9%,transparent 10%),radial-gradient(ellipse at 85% 39%,#1c6247 0 10%,transparent 11%),radial-gradient(circle at 55% 28%,#bd1725 0 7px,transparent 8px),radial-gradient(circle at 75% 52%,#d6b56c 0 6px,transparent 7px)}
+.holiday-garland{display:flex;justify-content:center;align-items:center;gap:clamp(8px,2vw,24px);font-size:clamp(1.1rem,2.4vw,2rem);padding:0 0 18px;border-bottom:1px solid #c9a45f88;margin:0 auto 26px;max-width:620px}
+.holiday-garland span:nth-child(2n){filter:drop-shadow(0 0 7px #e9c779)}
+.holiday-corner{position:absolute;top:88px;font-size:clamp(2rem,4vw,3.8rem);filter:drop-shadow(0 5px 8px #0008)}
+.holiday-corner-left{left:24px}.holiday-corner-right{right:24px}
+.holiday-kicker{font-size:.82rem;letter-spacing:.15em;font-weight:800;color:#e8c77d;margin:0 auto 18px}
+.holiday-divider{display:flex;justify-content:center;gap:20px;color:#e8c77d;font-size:1.15rem;margin:20px auto}
+.holiday-note{color:#f3dfb2;font-size:1rem;margin:2px 0 14px}
+.holiday-bottom{font-size:clamp(1.25rem,2.5vw,2rem);letter-spacing:.2em;margin-top:24px;filter:drop-shadow(0 0 7px #d5ad5c)}
+.pricebox .price-old{font:1.8rem var(--serif);color:#c0b6a7;text-decoration:line-through;text-decoration-color:#e23b45;text-decoration-thickness:3px;margin:12px 0 0}
+.pricebox .price-new{font:500 clamp(3.8rem,8vw,5.2rem)/1 var(--serif);color:#f0d38f;margin:4px 0 14px}
+@media(max-width:560px){.holiday-corner{top:68px}.holiday-corner-left{left:10px}.holiday-corner-right{right:10px}.holiday-kicker{font-size:.68rem;letter-spacing:.08em}.holiday-garland{gap:7px}.holiday-pricebox{padding-top:32px}}
+
+
+<style>
+.campaign-banner{display:block;width:100%;line-height:0;background:#f5f0e5;text-align:center}
+.campaign-banner img{display:block;width:100%;height:auto;margin:0 auto}
+.campaign-banner:focus-visible{outline:3px solid #0abab5;outline-offset:-5px}
+</style>
+</head><body>
+<a class="campaign-banner" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77" target="_blank" rel="noopener noreferrer" aria-label="Придбати курс «Французька граматика без драми» за спеціальною новорічною ціною"><img src="assets/novorichna-propozytsiya.png" alt="Новорічна пропозиція: Французька граматика без драми. Замість 3 790 гривень — 1 895 гривень. Придбати курс."></a>
 <header><div class="wrap top"><a class="brand" href="#top"><img src="assets/chouette-logo.webp" alt="Емблема Chouette Bleue"><span><strong>ATELIER DE FRANÇAIS</strong><small>CHOUETTE BLEUE</small></span></a><div class="topnote">L'art d'apprendre le français</div></div></header>
 <main id="top">
-<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">ATELIER DE FRANÇAIS CHOUETTE BLEUE · COURS A1</div><h1>Французька<br><span>граматика</span><br><em>без драми</em></h1><div class="sub">Граматичний дистанційний курс для початківців</div><p class="hero-statement">Підручники пояснюють правила, а ми вчимо ними користуватись.</p><p class="desc">Послідовне пояснення граматики, зрозумілі матеріали та практика після кожної теми. Від простого до складного — крок за кроком.</p><div class="chips"><span class="chip">16 УРОКІВ</span><span class="chip">1 МІСЯЦЬ НАВЧАННЯ</span><span class="chip">РЕЗУЛЬТАТ: РІВЕНЬ A1</span></div><div class="offer"><div class="offer-label">СПЕЦІАЛЬНА ВАРТІСТЬ КУРСУ 3790 ГРН</div></div><a class="button" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77" target="_blank" rel="noopener noreferrer">Придбати курс за 3 790 гривень ↗</a><div class="tiny">Доступ до матеріалів — 3 місяці з моменту активації</div></div><div class="hero-visual"><div class="photo"><img src="assets/bez-dramy-hero.png" alt="Фото з наданого референсу для першої сторінки"></div><div class="logo-stamp"><img src="assets/chouette-logo.webp" alt="Емблема школи"></div></div></div></section>
+<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">ATELIER DE FRANÇAIS CHOUETTE BLEUE · COURS A1</div><h1>Французька<br><span>граматика</span><br><em>без драми</em></h1><div class="sub">Граматичний дистанційний курс для початківців</div><p class="hero-statement">Підручники пояснюють правила, а ми вчимо ними користуватись.</p><p class="desc">Послідовне пояснення граматики, зрозумілі матеріали та практика після кожної теми. Від простого до складного — крок за кроком.</p><div class="chips"><span class="chip">16 УРОКІВ</span><span class="chip">1 МІСЯЦЬ НАВЧАННЯ</span><span class="chip">РЕЗУЛЬТАТ: РІВЕНЬ A1</span></div><div class="offer holiday-offer">
+<div class="holiday-trim" aria-hidden="true">🎄 ✨ 🎁 ✨ 🎅</div>
+<div class="offer-label">СПЕЦІАЛЬНА НОВОРІЧНА ПРОПОЗИЦІЯ</div>
+<div class="holiday-prices"><span class="old">3 790 грн</span><span class="new">1 895 грн</span></div>
+</div><a class="button" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77" target="_blank" rel="noopener noreferrer">Придбати курс</a><div class="tiny">Доступ до матеріалів — 3 місяці з моменту активації</div></div><div class="hero-visual"><div class="photo"><img src="assets/noworichna-zastavka.webp" alt="Новорічна обкладинка курсу «Французька граматика без драми»"></div><div class="logo-stamp"><img src="assets/chouette-logo.webp" alt="Емблема школи"></div></div></div></section>
 <section class="intro"><div class="wrap intro-grid"><div class="intro-art"><img src="assets/online-learning.jpeg" alt="Онлайн-навчання французької мови — Atelier de français Chouette Bleue"></div><div class="intro-copy"><div class="eyebrow">LE COURS · NIVEAU A1</div><h2>Граматика, яку можна зрозуміти</h2><p class="lead">Французька граматика без перевантаження складними правилами та сухою теорією.</p><p>«Французька граматика без драми» — дистанційний курс для початківців, який допоможе зрозуміти та впевнено опанувати базові граматичні конструкції французької мови.</p><p>Курс побудований за принципом «від простого до складного»: кожна нова тема логічно продовжує попередню, тому навчання проходить послідовно та системно.</p></div></div></section>
 <section class="section features"><div class="wrap"><div class="head"><div class="eyebrow">VOTRE PARCOURS</div><h2>Усе необхідне для системного навчання</h2><p>Кожен урок поєднує пояснення, матеріали та практичне застосування граматики.</p></div><div class="feature-grid"><article class="feature"><b>01</b><h3>Відеоуроки</h3><p>Детальні пояснення граматичних тем.</p></article><article class="feature"><b>02</b><h3>PDF-конспекти</h3><p>Правила, приклади та пояснення у зручному форматі.</p></article><article class="feature"><b>03</b><h3>Практичні вправи</h3><p>Читання, письмо, аудіювання та говоріння.</p></article><article class="feature"><b>04</b><h3>Інтерактивні тренажери</h3><p>Закріплення й автоматизація граматичних навичок.</p></article><article class="feature"><b>05</b><h3>Тести</h3><p>Самоперевірка та контроль засвоєння матеріалу.</p></article><article class="feature"><b>06</b><h3>Перевірка викладачем</h3><p>Перевірка домашніх завдань та індивідуальний зворотний зв'язок.</p></article><article class="feature"><b>07</b><h3>Щотижневі Zoom-сесії</h3><p>Живі зустрічі з викладачем один раз на тиждень.</p></article><article class="feature"><b>08</b><h3>Доступ 24/7</h3><p>Навчайтеся з комп'ютера, планшета або смартфона.</p></article></div></div></section>
 <section class="section dark"><div class="wrap"><div class="head"><div class="eyebrow">COMMENT ÇA MARCHE</div><h2>Ваш навчальний маршрут</h2><p>Від першого пояснення до практики та зворотного зв'язку.</p></div><div class="learning"><article class="learn"><div class="n">01</div><h3>Перегляньте урок</h3><p>Розберіться з новою граматичною темою у відеопоясненні.</p></article><article class="learn"><div class="n">02</div><h3>Опрацюйте конспект</h3><p>Повторіть правила та приклади у PDF-матеріалах.</p></article><article class="learn"><div class="n">03</div><h3>Виконайте вправи</h3><p>Закріпіть тему в усіх основних видах мовленнєвої діяльності.</p></article><article class="learn"><div class="n">04</div><h3>Пройдіть тести</h3><p>Перевірте, наскільки добре засвоїли матеріал.</p></article><article class="learn"><div class="n">05</div><h3>Надішліть домашню роботу</h3><p>Передайте виконані завдання викладачу на перевірку.</p></article><article class="learn"><div class="n">06</div><h3>Отримайте рекомендації</h3><p>Розберіть помилки та поставте запитання під час Zoom-сесії.</p></article></div></div></section>
@@ -44,7 +89,26 @@ header{background:var(--ivory);border-bottom:1px solid #c5a45d80}.top{height:88p
 <section class="section stats"><div class="wrap"><div class="head"><div class="eyebrow">VOTRE RYTHME</div><h2>Навчання у зручному темпі</h2><p>Матеріали доступні цілодобово, а нові уроки відкриваються поступово.</p></div><div class="stat-grid"><div class="stat"><strong>16</strong><span>уроків</span></div><div class="stat"><strong>1</strong><span>місяць навчання</span></div><div class="stat"><strong>3</strong><span>місяці доступу</span></div><div class="stat"><strong>24/7</strong><span>доступ до матеріалів</span></div></div><div class="rule"></div><p style="text-align:center;color:#d8cdb9;font-size:.86rem">Доступ до всіх матеріалів надається на 3 місяці з моменту активації. Кожен наступний урок відкривається через один день.</p></div></section>
 <section class="section audience-section"><div class="wrap"><div class="head"><div class="eyebrow">POUR QUI?</div><h2>Цей курс для вас, якщо ви…</h2><p>Хочете опанувати базову граматику французької мови та вибудувати системні знання для подальшого навчання.</p></div><div class="audience"><div class="aud">Лише починаєте вивчати французьку мову.</div><div class="aud">Хочете системно розібратися з базовими граматичними правилами.</div><div class="aud">Прагнете навчатися у власному темпі, у зручний час.</div><div class="aud">Хочете не просто знати правила, а правильно застосовувати їх на практиці.</div><div class="aud">Маєте прогалини на базовому рівні та бажаєте систематизувати свої знання.</div></div></div></section>
 <section class="section dark result-section"><div class="wrap result"><div class="medal">A1</div><div class="eyebrow">VOTRE RÉSULTAT</div><h2>Міцний граматичний фундамент</h2><p>Після проходження курсу ви зможете впевненіше орієнтуватися в основних граматичних конструкціях французької мови, будувати прості правильні речення та матимете основу для подальшого розвитку мовних навичок.</p><div class="rule"></div><div class="eyebrow">РЕЗУЛЬТАТ НАВЧАННЯ · РІВЕНЬ A1</div><p style="font: .8rem var(--sans);color:#c5bba9">Відповідно до Загальноєвропейських рекомендацій з мовної освіти.</p></div></section>
-<section class="section price" id="price"><div class="wrap"><div class="pricebox"><div class="eyebrow">СПЕЦІАЛЬНА ВАРТІСТЬ КУРСУ 3790 ГРН</div><h2>Французька граматика<br><em>без драми</em></h2><div class="rule"></div><p style="color:#d5cbb8;margin-bottom:24px">16 уроків · 1 місяць навчання · рівень A1</p><a class="button" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77" target="_blank" rel="noopener">Придбати курс за 3 790 гривень ↗</a><div class="tiny" style="color:#c5bba9">Після натискання відкриється захищена сторінка оплати WayForPay.</div></div></div></section>
+<section class="section price" id="price">
+  <div class="wrap">
+    <div class="pricebox holiday-pricebox">
+      <div class="holiday-garland" aria-hidden="true">
+        <span>✦</span><span>🎄</span><span>✧</span><span>🔴</span><span>✦</span><span>🎁</span><span>✧</span><span>🔴</span><span>🎄</span><span>✦</span>
+      </div>
+      <div class="holiday-corner holiday-corner-left" aria-hidden="true">🎁</div>
+      <div class="holiday-corner holiday-corner-right" aria-hidden="true">🎅</div>
+      <div class="holiday-kicker">✧  СПЕЦІАЛЬНА НОВОРІЧНА ПРОПОЗИЦІЯ  ✧</div>
+      <h2>Французька граматика<br><em>без драми</em></h2>
+      <div class="holiday-divider"><span>❄</span><span>✦</span><span>❄</span></div>
+      <div class="price-old">3 790 грн</div>
+      <div class="price-new">1 895 грн</div>
+      <p class="holiday-note">🎁 Новорічна ціна на курс для початківців</p>
+      <p style="color:#d5cbb8;margin-bottom:24px">16 уроків · 1 місяць навчання · рівень A1</p>
+      <a class="button" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77">Придбати курс</a>
+      <div class="holiday-bottom" aria-hidden="true">🎄　🎁　❄　✨　🎄</div>
+    </div>
+  </div>
+</section>
 <section class="section faq-section"><div class="wrap"><div class="head"><div class="eyebrow">QUESTIONS</div><h2>Кілька важливих деталей</h2></div><div class="faq">
 <details><summary>Який рівень потрібен для навчання?</summary><p>Курс буде корисним для будь-якого рівня з повного нуля до впевненого володіння французькою.</p></details>
 <details><summary>Скільки триває навчання?</summary><p>Навчання триває один місяць, уроки відкриваються через день, доступ до курсу залишається відкритим впродовж трьох місяців.</p></details>
@@ -52,4 +116,6 @@ header{background:var(--ivory);border-bottom:1px solid #c5a45d80}.top{height:88p
 <details><summary>Чи є живі онлайн-зустрічі?</summary><p>Так, один раз на тиждень проходять групові Zoom-сесії з викладачем у форматі питання — відповіді.</p></details>
 </div></div></section>
 <section class="legal"><div class="wrap"><div class="eyebrow">INFORMATION</div><h2>Важливо</h2><p>Здійснюючи оплату за дистанційний курс, Замовник розуміє та підтверджує, що втрачає право на повернення коштів після того, як отримав доступ до навчальної дистанційної платформи.</p><p>Виконавець не дає жодних гарантій, що Замовник досягне якихось результатів за допомогою інструментів, стратегій або інформації, розміщеної на сайті та навчальній дистанційній платформі. Всі продукти і сервіси компанії призначені для освітніх цілей. Жодна інформація на цьому сайті або будь-яких інших сайтах компанії не гарантує і не обіцяє отримання результатів. Замовник несе відповідальність за свої дії і результати. Реєструючись на дистанційному курсі, Замовник знімає з Виконавця відповідальність за свої дії та результати.</p><h3>Мовний стиль курсу</h3><p>Матеріал викладено у живій розмовній українській мові з елементами змішаного мовлення. Можливі окремі мовні неточності та помилки перекладу. Якщо для вас важлива академічна чистота — врахуйте це перед покупкою.</p></div></section>
-</main><footer><div class="wrap foot"><div><strong>ATELIER DE FRANÇAIS CHOUETTE BLEUE</strong><br><small>La langue. La confiance.</small></div><small>© <span id="year"></span> ATELIER DE FRANÇAIS CHOUETTE BLEUE</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+</main><footer><div class="wrap foot"><div><strong>ATELIER DE FRANÇAIS CHOUETTE BLEUE</strong><br><small>La langue. La confiance.</small></div><small>© <span id="year"></span> ATELIER DE FRANÇAIS CHOUETTE BLEUE</small></div></footer>
+<a class="campaign-banner" href="https://secure.wayforpay.com/button/b3a8c0d7d3d77" target="_blank" rel="noopener noreferrer" aria-label="Придбати курс «Французька граматика без драми» за спеціальною новорічною ціною"><img src="assets/novorichna-propozytsiya.png" alt="Новорічна пропозиція: Французька граматика без драми. Замість 3 790 гривень — 1 895 гривень. Придбати курс."></a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>

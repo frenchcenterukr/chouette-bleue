@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Французька граматика для початківців — Урок 4 | Atelier de français Chouette Bleue</title>
+<style>
+:root{--coral:#ff5a5f;--yellow:#ffd93d;--blue:#3155d9;--lav:#a78bfa;--cream:#fffdf7;--ink:#20233a;--green:#23834b;--greenbg:#d9f4df;--red:#c33b35;--redbg:#ffe3e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(125deg,var(--blue),#6b55d9 70%,var(--lav));color:white;text-align:center;padding:24px 16px 26px;border-bottom:5px solid var(--yellow)}
+.brand{font-size:13px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.owl{font-size:48px;line-height:1.1;margin:8px}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.12;margin:8px auto}
+.sub{font-size:14px;color:#f1edff;letter-spacing:.04em}
+.lesson{display:inline-block;background:var(--coral);padding:5px 15px;border-radius:20px;font-weight:800;margin-top:12px}
+main{max-width:930px;margin:20px auto;padding:0 14px 120px}
+.panel,.section{background:#fff;border:2px solid #e8e4f2;border-radius:16px;padding:16px 18px;margin:13px 0;box-shadow:0 4px 14px #20233a10}
+.intro{background:#fff2b8;border-color:#f1d45c}
+.stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;font-weight:800;color:#52536b}
+.track{height:10px;background:#eeeaf5;border-radius:20px;margin:10px 0 0;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,var(--coral),var(--yellow));transition:width .2s}
+h2{font-size:21px;color:var(--blue);border-bottom:2px solid var(--yellow);padding-bottom:7px;margin:4px 0 8px}
+.desc{color:#696a7a;margin:0 0 10px}
+.q{padding:14px 8px;border-top:1px solid #eeeaf5;border-radius:10px;margin:0}
+.q:first-of-type{border-top:0}
+.qrow{display:flex;gap:11px}
+.num{width:31px;height:31px;flex:none;border:2px solid var(--lav);border-radius:50%;display:grid;place-items:center;color:var(--blue);font-weight:800;font-size:14px}
+.body{flex:1;min-width:0}
+.prompt{font-size:16px;font-weight:750;margin:0 0 11px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:15px Arial;border:2px solid #dedbe9;border-radius:10px;background:#fff;padding:9px 13px;color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.sel{background:#e8edff;border-color:var(--blue)}
+.opt.right{background:var(--greenbg)!important;border:2px solid var(--green)!important;color:#155b31!important;font-weight:800}
+.opt.wrong{background:var(--redbg)!important;border:2px solid var(--red)!important;color:#8f211d!important;font-weight:800}
+.answer{font:16px Arial;width:100%;max-width:600px;padding:10px 12px;border:2px solid #dcd9e8;border-radius:9px;background:#fff;color:var(--ink)}
+.answer.right{background:var(--greenbg);border:2px solid var(--green)}
+.answer.wrong{background:var(--redbg);border:2px solid var(--red)}
+.check-one{display:inline-block;margin-top:8px;border:0;border-radius:9px;padding:8px 13px;background:var(--blue);color:#fff;font-weight:800;cursor:pointer}.feedback{font-size:14px;margin-top:9px;padding:9px 11px;border-radius:8px;display:none}
+.feedback.good{display:block;background:var(--greenbg);color:#155b31}
+.feedback.bad{display:block;background:var(--redbg);color:#8f211d}
+.rule{margin-top:7px;padding:9px 11px;background:#fff5df;border-left:4px solid #e1b83d;border-radius:6px;color:#594b2e}
+.sticky-actions{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:#fffefb;border-top:2px solid #e4dfef;box-shadow:0 -5px 22px #20233a20;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.action-inner{max-width:930px;margin:auto;display:flex;gap:10px;align-items:center}
+.action{flex:1;border:0;border-radius:11px;padding:12px 10px;font-size:15px;font-weight:800;cursor:pointer}
+.primary{background:var(--coral);color:white}
+.secondary{background:var(--blue);color:white}
+.action:active{transform:translateY(1px)}
+#result{display:none;background:#fff2b8;border:2px solid #e1b83d;border-radius:14px;padding:15px;margin:18px 0;font-weight:800}
+@media(max-width:520px){.panel,.section{padding:13px}.opt{padding:8px 10px}.action{font-size:14px}.qrow{gap:7px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">Atelier de français Chouette Bleue</div>
+<div class="owl" aria-hidden="true">🦉</div>
+<h1>Французька граматика для початківців</h1>
+<div class="sub">Іменники та прикметники · рід і число</div>
+<div class="lesson">УРОК 4</div>
+</header>
+<main>
+<section class="panel intro">Виконуй завдання по черзі. У тестах результат з’являється одразу після вибору варіанта. У вправах із введенням тексту натисни кнопку «Перевірити» під відповіддю.</section>
+<section class="panel">
+<button type="button" class="check-one" onclick="resetAll()">Скинути всі відповіді</button>
+<div class="stats"><span>Виконано: <b id="done">0</b> / 50</span><span>Правильних: <b id="score">0</b></span><span id="pct">0%</span></div>
+<div class="track"><div id="bar"></div></div>
+</section>
+<div id="quiz"></div>
+</main>
+<script>
+
+
+
+const sections = [
+["1. Утвори множину іменників","Обери правильну форму." ,[
+["cheval",["chevals","chevaux","chevales"],1,"У більшості іменників на -al у множині -aux: cheval → chevaux."],
+["journal",["journaux","journals","journalx"],0,"journal → journaux."],
+["nez",["nezs","nezes","nez"],2,"Іменники на -z не змінюються у множині."],
+["bijou",["bijous","bijoux","bijoes"],1,"bijou → bijoux."],
+["travail",["travails","travaux","travailes"],1,"У цьому слові -ail змінюється на -aux: travail → travaux."]
+]],
+["2. Перетвори словосполучення у множину","Впиши повну форму, зберігаючи всі слова." ,[
+["un livre intéressant","livres intéressants","Прикметник узгоджується з іменником у множині: intéressant → intéressants."],
+["un animal sauvage","animaux sauvages","animal → animaux; sauvage → sauvages."],
+["un jeu amusant","jeux amusants","jeu → jeux; amusant → amusants."],
+["un travail difficile","travaux difficiles","travail → travaux; difficile → difficiles."],
+["un nez rouge","nez rouges","nez не змінюється; rouge → rouges."]
+]],
+["3. Утвори жіночі форми назв професій","Впиши жіночу форму." ,[
+["un étudiant → une …","étudiante","До étudiant додаємо -e: étudiante."],
+["un vendeur → une …","vendeuse","У цій моделі -eur переходить у -euse: vendeur → vendeuse."],
+["un boulanger → une …","boulangère","У boulanger змінюється закінчення: boulangère."],
+["un acteur → une …","actrice","acteur → actrice."],
+["un musicien → une …","musicienne","Подвоюємо n і додаємо -e: musicienne."]
+]],
+["4. Утвори жіночі форми прикметників","Впиши форму, яка узгоджується з жіночим іменником." ,[
+["petit → une maison …","petite","Додаємо -e: petit → petite."],
+["heureux → une fille …","heureuse","-eux переходить у -euse: heureux → heureuse."],
+["sportif → une femme …","sportive","-if переходить у -ive: sportif → sportive."],
+["blanc → une robe …","blanche","blanc → blanche."],
+["cher → une voiture …","chère","У cher додаємо -e та змінюємо вимову/написання: chère."]
+]],
+["5. Утвори множину прикметників","Впиши форму множини." ,[
+["grand → grands","grands","У більшості прикметників додаємо -s."],
+["heureuse → heureuses","heureuses","У жіночій формі множини додаємо -s."],
+["national → nationaux","nationaux","Прикметники на -al часто мають множину на -aux."],
+["beau → beaux","beaux","beau → beaux."],
+["roux → roux","roux","Прикметник на -x не змінюється у множині."]
+]],
+["6. Доповни речення","Впиши правильну форму прикметника." ,[
+["Les maisons sont … (blanc)","blanches","Жіночий рід і множина: blanche → blanches."],
+["Mes frères sont … (sportif)","sportifs","Чоловічий рід, множина: sportif → sportifs."],
+["Paul et Marc sont … (heureux)","heureux","Форма heureux уже має -x у множині."],
+["Les étudiantes sont … (intelligent)","intelligentes","Жіночий рід множини: intelligente → intelligentes."],
+["Les exercices sont … (facile)","faciles","У множині додаємо -s: faciles."]
+]],
+["7. Обери правильну форму","Обери варіант, який граматично узгоджується з реченням." ,[
+["Marie est … (heureux)",["heureux","heureuse","heureuses"],1,"Marie — жіночий рід, однина: heureuse."],
+["Les garçons sont … (grand)",["grande","grands","grandes"],1,"Чоловічий рід, множина: grands."],
+["Les robes sont … (beau)",["beaux","belles","belle"],1,"Жіночий рід множини: belles."],
+["Les professeurs sont … (sérieux)",["sérieuse","sérieux","sérieuses"],1,"Для чоловічого роду множини: sérieux."],
+["Sophie et Léa sont … (actif)",["actives","actifs","active"],0,"Жіночий рід множини: actives."]
+]],
+["8. Знайди й виправ помилку","Впиши правильний варіант виділеного фрагмента." ,[
+["Les cheval sont rapides. → Les … sont rapides.","chevaux","cheval → chevaux."],
+["Elles sont intelligent. → Elles sont …","intelligentes","Elles — жіночий рід множини: intelligentes."],
+["Mes sœurs sont sportif. → Mes sœurs sont …","sportives","Жіночий рід множини: sportives."],
+["Les journal sont intéressants. → Les … sont intéressants.","journaux","journal → journaux."],
+["Les maisons sont blanc. → Les maisons sont …","blanches","Жіночий рід множини: blanches."]
+]],
+["9. Перетвори речення","Зміни число або рід відповідно до інструкції." ,[
+["Le garçon est intelligent. → Les garçons …","sont intelligents","У множині змінюються дієслово être та прикметник."],
+["La fille est heureuse. → Les filles …","sont heureuses","У множині: est → sont; heureuse → heureuses."],
+["Il est acteur. → Elle est …","actrice","Жіноча форма професії: acteur → actrice."],
+["Le vendeur est sérieux. → La vendeuse est …","sérieuse","vendeur → vendeuse; sérieux → sérieuse."],
+["Le livre est intéressant. → Les livres …","sont intéressants","У множині: est → sont; intéressant → intéressants."]
+]],
+["10. Змішані завдання","Застосуй кілька правил одночасно." ,[
+["Ma mère est … (boulanger).","boulangère","Жіноча форма професії: boulangère."],
+["Mes amies sont … et … (sportif, heureux).","sportives et heureuses","Обидва прикметники — жіночий рід множини."],
+["Les … (animal) sont … (dangereux).","animaux dangereux","animal → animaux; dangereux має однакову форму в чоловічому роді однини та множини."],
+["Les actrices sont … (célèbre).","célèbres","У множині додаємо -s: célèbres."],
+["Les étudiantes sont … (sérieux).","sérieuses","Жіночий рід: sérieuse; множина: sérieuses."]
+]]
+];
+function normalize(v){
+ return String(v==null?"":v).trim().toLocaleLowerCase("fr")
+ .replace(/[.!?]/g,"").replace(/\s+/g," ");
+}
+function getQuestion(n){
+ for(const section of sections) for(const q of section[2]) if(q._n===n) return q;
+ return null;
+}
+function render(){
+ const root=document.getElementById("quiz");root.innerHTML="";
+ let n=0;
+ sections.forEach(section=>{
+  const sec=document.createElement("section");sec.className="section";
+  const h=document.createElement("h2");h.textContent=section[0];
+  const d=document.createElement("p");d.className="desc";d.textContent=section[1];
+  sec.append(h,d);
+  section[2].forEach(q=>{
+   n++;q._n=n;
+   const card=document.createElement("div");card.className="q";card.id="q"+n;
+   const row=document.createElement("div");row.className="qrow";
+   const num=document.createElement("div");num.className="num";num.textContent=n;
+   const body=document.createElement("div");body.className="body";
+   const prompt=document.createElement("div");prompt.className="prompt";prompt.textContent=q[0];body.appendChild(prompt);
+   if(Array.isArray(q[1])){
+    const opts=document.createElement("div");opts.className="opts";
+    q[1].forEach((label,i)=>{
+     const b=document.createElement("button");b.type="button";b.className="opt";b.textContent=label;
+     b.addEventListener("click",()=>{
+      opts.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));
+      b.classList.add("sel");card.dataset.v=String(i);
+      showFeedback(q);updateStats();
+     });
+     opts.appendChild(b);
+    });body.appendChild(opts);
+   }else{
+    const input=document.createElement("input");input.type="text";input.className="answer";
+    input.placeholder="Введи відповідь";input.autocomplete="off";
+    input.addEventListener("input",()=>{
+      card.dataset.v=input.value;
+      clearFeedback(n);updateStats();
+    });
+    input.addEventListener("keydown",ev=>{
+      if(ev.key==="Enter"){ev.preventDefault();showFeedback(q);updateStats();}
+    });
+    const check=document.createElement("button");
+    check.type="button";check.className="check-one";check.textContent="Перевірити";
+    check.addEventListener("click",()=>{showFeedback(q);updateStats();});
+    body.append(input,check);
+   }
+   const fb=document.createElement("div");fb.className="feedback";fb.id="fb"+n;body.appendChild(fb);
+   row.append(num,body);card.appendChild(row);sec.appendChild(card);
+  });
+  root.appendChild(sec);
+ });
+ updateStats();
+}
+function clearFeedback(n){
+ const card=document.getElementById("q"+n);if(!card)return;
+ card.querySelectorAll(".opt").forEach(x=>x.classList.remove("right","wrong"));
+ const input=card.querySelector(".answer");if(input)input.classList.remove("right","wrong");
+ const fb=document.getElementById("fb"+n);fb.className="feedback";fb.textContent="";
+}
+function getValue(q){
+ const card=document.getElementById("q"+q._n);
+ return card && card.dataset.v!==undefined ? card.dataset.v : "";
+}
+function isCorrect(q){
+ const v=getValue(q);
+ if(Array.isArray(q[1]))return v!=="" && Number(v)===Number(q[2]);
+ return v.trim()!=="" && normalize(v)===normalize(q[1]);
+}
+function showFeedback(q){
+ const card=document.getElementById("q"+q._n);
+ const fb=document.getElementById("fb"+q._n);
+ const ok=isCorrect(q);
+ card.querySelectorAll(".opt").forEach((b,i)=>{
+  b.classList.remove("right","wrong");
+  if(i===q[2])b.classList.add("right");
+  if(b.classList.contains("sel")&&!ok)b.classList.add("wrong");
+ });
+ const input=card.querySelector(".answer");
+ if(input){
+  input.classList.remove("right","wrong");
+  input.classList.add(ok?"right":"wrong");
+ }
+ fb.className="feedback "+(ok?"good":"bad");
+ const answer=Array.isArray(q[1])?q[1][q[2]]:q[1];
+ fb.textContent=(ok?"✓ Правильно. ":"✗ Правильна відповідь: "+answer+". ")+q[Array.isArray(q[1])?3:2];
+}
+function updateStats(){
+ let done=0,score=0,total=0;
+ sections.forEach(s=>s[2].forEach(q=>{total++;if(getValue(q).trim()!==""){done++;if(isCorrect(q))score++;}}));
+ document.getElementById("done").textContent=done;
+ document.getElementById("score").textContent=score;
+ document.getElementById("pct").textContent=Math.round(done/total*100)+"%";
+ document.getElementById("bar").style.width=(done/total*100)+"%";
+}
+function resetAll(){
+ sections.forEach(s=>s[2].forEach(q=>{
+  const card=document.getElementById("q"+q._n);delete card.dataset.v;
+  card.querySelectorAll(".opt").forEach(b=>b.classList.remove("sel","right","wrong"));
+  const input=card.querySelector(".answer");
+  if(input){input.value="";input.classList.remove("right","wrong");}
+  clearFeedback(q._n);
+ }));
+ updateStats();window.scrollTo({top:0,behavior:"smooth"});
+}
+render();updateStats();
+</script>
+</body></html>
